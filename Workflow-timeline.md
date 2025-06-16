@@ -1,116 +1,119 @@
-🧭 Phase 0: Planning & Setup (Week 0–1)
-Goal: Establish the foundation.
+# Dustwalker – Solo Dev Workflow (Unreal Engine 5)
 
- Finalize GDD and TDD (done ✅)
+This page outlines a realistic, phase-based development workflow for *Dustwalker*, designed for a solo developer using Unreal Engine 5.
 
- Create GitHub repo + project documentation structure
+---
 
- Set up a blank UE5 project (Third-Person Template)
+## 🧭 Phase 0: Planning & Setup (Week 0–1)
 
- Define core folders (Blueprints, Systems, UI, etc.)
+**Goal**: Establish the foundation.
 
- Import basic placeholder assets (free packs or Quixel)
+- [ ] Finalize GDD and TDD
+- [ ] Create GitHub repo + wiki/documentation structure
+- [ ] Set up blank UE5 project (Third-Person Template)
+- [ ] Define project folder structure (Blueprints, Systems, UI, etc.)
+- [ ] Import placeholder assets (e.g. Quixel Megascans, free packs)
 
-🔨 Phase 1: Core Loop Prototype (Week 1–3)
-Goal: Make the basic “run-return-upgrade” loop functional.
+---
 
- Implement player movement: sprint, jump, basic collision
+## 🔨 Phase 1: Core Loop Prototype (Week 1–3)
 
- Add global storm timer + UI bar
+**Goal**: Make the basic “run-return-upgrade” loop functional.
 
- Create a test ruin blueprint with 1–2 loot points
+- [ ] Implement player movement (sprint, jump, collisions)
+- [ ] Add global storm timer with basic UI
+- [ ] Create one test ruin with loot points
+- [ ] Detect storm timeout or player return to base
+- [ ] Allow simple upgrades using a `SaveGame` system
 
- Make the run end when time expires or player returns to base
+**✅ Milestone**: A working run/return loop with collectible resources.
 
- Allow return to base with collected resources
+---
 
- Save simple upgrade data using UE SaveGame
+## 🧱 Phase 2: Procedural Environment & Storm VFX (Week 4–6)
 
-🧪 Deliverable: A loop where the player explores, grabs loot, and returns before the storm.
+**Goal**: Make exploration varied and visually intense.
 
-🧱 Phase 2: Procedural Environment & Storm VFX (Week 4–6)
-Goal: Make exploration varied and visually intense.
+- [ ] Build simple procedural ruin placement using Blueprints
+- [ ] Integrate storm VFX (Niagara fog, dust, sound)
+- [ ] Time-based storm intensification (visibility, audio)
+- [ ] Optimize with World Partition & Nanite
 
- Build simple PCG system or BP spawning grid for ruins
+**✅ Milestone**: Dynamic map and storm intensity that pressures exploration.
 
- Add storm VFX (Niagara fog, wind, dust, audio layers)
+---
 
- Implement gradual visibility/fx changes as time runs out
+## 🧰 Phase 3: Tools, Loot & Inventory (Week 6–8)
 
- Optimize world performance with World Partition/Nanite
+**Goal**: Add player progression and resource gathering.
 
-🧪 Deliverable: Playable loop with multiple ruins and dynamic storm pressure.
+- [ ] Implement a basic inventory system
+- [ ] Create loot types: Scrap, Water, Cores, Relics
+- [ ] Add first tool: Echo Locator (pulse-based scanner)
+- [ ] Place interactables (loot containers, barrels, relics)
+- [ ] Link upgrades/tools to player progress
 
-🧰 Phase 3: Tools, Loot & Inventory (Week 6–8)
-Goal: Add player progression + collection systems.
+**✅ Milestone**: Player gathers resources and upgrades tools between runs.
 
- Implement a basic inventory system (drag/drop optional)
+---
 
- Create 2–3 resource types: scrap, water, cores
+## ⚔️ Phase 4: Enemies & Hazards (Week 9–11)
 
- Add first tool: Echo Locator (pulse reveal + cooldown)
+**Goal**: Introduce threats and encourage cautious exploration.
 
- Add interactables: loot crate, water barrel, relics
+- [ ] Implement simple AI using Behavior Trees (patrol, chase)
+- [ ] Add first enemy: Scavenger or Guardian
+- [ ] Add basic defense/combat or stealth system
+- [ ] Create hazards: sand pits, collapsing floors, heat zones
 
- Tie tools to upgrades from previous run
+**✅ Milestone**: Players face risk beyond just the storm timer.
 
-🧪 Deliverable: Scavenging feels rewarding and upgrades matter.
+---
 
-⚔️ Phase 4: Enemies & Hazards (Week 9–11)
-Goal: Introduce challenge and risk.
+## 🏗️ Phase 5: Base Systems & Lore (Week 12–14)
 
- Add simple AI (Behavior Trees): patrol, chase, flee
+**Goal**: Make the home base persistent and meaningful.
 
- Add one enemy type (Scavenger or Guardian)
+- [ ] Build base upgrade UI (tiers or modules)
+- [ ] Enable crafting/upgrade options (scanner, hydro-farm, storage)
+- [ ] Add lore collection via data pads or relics
+- [ ] Save/load upgrades using `SaveGame`
 
- Add basic combat or avoidance system (optional weapon or stealth)
+**✅ Milestone**: Player grows their base and uncovers world history.
 
- Introduce hazards: sand pits or crumble traps
+---
 
-🧪 Deliverable: Player must survive more than just the storm.
+## 🎮 Phase 6: UI Polish & Feedback (Week 15–17)
 
-🏗️ Phase 5: Base Systems & Lore (Week 12–14)
-Goal: Expand the persistent base and reward progression.
+**Goal**: Improve clarity, immersion, and responsiveness.
 
- Build base upgrade UI (simple tiered system)
+- [ ] Add end-of-run summary (loot, time, XP)
+- [ ] Polish HUD: timer bar, compass, quick inventory
+- [ ] Add sound feedback for pickups and danger
+- [ ] Animate storm progression with camera shake, wind visuals
 
- Add crafting or facility upgrades: scanner, hydroponics
+**✅ Milestone**: The game feels polished and responsive.
 
- Add lore terminal with collectible logs
+---
 
- Persist upgrades across runs using SaveGame
+## 🚀 Phase 7: Playtesting & Balancing (Week 18+)
 
-🧪 Deliverable: A persistent “home” that grows with the player.
+**Goal**: Finalize the core experience and smooth the rough edges.
 
-🎮 Phase 6: UI Polish & Feedback (Week 15–17)
-Goal: Improve presentation and player experience.
+- [ ] Playtest with external players (if possible)
+- [ ] Balance loot rarity, storm timer, and upgrade pacing
+- [ ] Fix bugs, polish UI, and optimize visuals
+- [ ] Add accessibility options (e.g., visual contrast, input remapping)
 
- Add run-end screen: time survived, loot gained
+**✅ Milestone**: Game is content-complete and ready for demo or early access.
 
- Polish HUD elements: compass, inventory quick view
+---
 
- Add audio feedback for pickups, danger, upgrades
+## 🌟 Stretch Features (Post-MVP)
 
- Add visual cues (e.g. sand blowing faster as storm nears)
+Optional features to expand post-launch or after MVP completion:
 
-🧪 Deliverable: The game feels immersive and reactive.
-
-🚀 Phase 7: Playtesting & Balancing (Week 18+)
-Goal: Fine-tune pacing, difficulty, and polish.
-
- Playtest internally
-
- Balance run length vs. upgrade pace
-
- Optimize performance (especially storm FX, AI)
-
- Add quality-of-life tweaks based on feedback
-
-🌟 Optional: Stretch Features (Post-Core MVP)
-Add new biomes (canyons, tech vaults)
-
-Factions or rival NPC scavengers
-
-Storm vehicle or drone assistant
-
-Procedural lore/story generation
+- [ ] **Storm Vehicle** (sand-skiff or deployable drone)
+- [ ] **AI Companion** (utility drone or scavenger dog)
+- [ ] **Factions** with dynamic territory control
+- [ ] **Leaderboards** for survival runs, loot scores
