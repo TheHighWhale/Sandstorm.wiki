@@ -71,6 +71,3 @@
 - Lore system (data pads, terminals)
 - Steam integration, controller support
 
----
-
-## Code & Folder Structure (suggested)
