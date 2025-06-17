@@ -9,9 +9,9 @@ This page outlines a realistic, phase-based development workflow for *Dustwalker
 **Goal**: Establish the foundation.
 
 - [x] Finalize GDD and TDD
-- [ ] Create GitHub repo + wiki/documentation structure
-- [ ] Set up blank UE5 project (Third-Person Template)
-- [ ] Define project folder structure (Blueprints, Systems, UI, etc.)
+- [x] Create GitHub repo + wiki/documentation structure
+- [x] Set up blank UE5 project (Third-Person Template)
+- [x] Define project folder structure (Blueprints, Systems, UI, etc.)
 - [ ] Import placeholder assets (e.g. Quixel Megascans, free packs)
 
 ---
