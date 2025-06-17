@@ -4,23 +4,11 @@ This page outlines a realistic, phase-based development workflow for *Dustwalker
 
 ---
 
-## 🧭 Phase 0: Planning & Setup (Week 0–1)
-
-**Goal**: Establish the foundation.
-
-- [x] Finalize GDD and TDD
-- [x] Create GitHub repo + wiki/documentation structure
-- [x] Set up blank UE5 project (Third-Person Template)
-- [x] Define project folder structure (Blueprints, Systems, UI, etc.)
-- [ ] Import placeholder assets (e.g. Quixel Megascans, free packs)
-
----
-
 ## 🔨 Phase 1: Core Loop Prototype (Week 1–3)
 
 **Goal**: Make the basic “run-return-upgrade” loop functional.
 
-- [ ] Implement player movement (sprint, jump, collisions)
+- [x] Implement player movement (sprint, jump, collisions)
 - [ ] Add global storm timer with basic UI
 - [ ] Create one test ruin with loot points
 - [ ] Detect storm timeout or player return to base
