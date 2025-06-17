@@ -9,7 +9,7 @@ This page outlines a realistic, phase-based development workflow for *Dustwalker
 **Goal**: Make the basic “run-return-upgrade” loop functional.
 
 - [x] Implement player movement (sprint, jump, collisions)
-- [ ] Add global storm timer with basic UI
+- [X] Add global storm timer with basic UI
 - [ ] Create one test ruin with loot points
 - [ ] Detect storm timeout or player return to base
 - [ ] Allow simple upgrades using a `SaveGame` system
