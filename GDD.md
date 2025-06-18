@@ -31,6 +31,15 @@
 
 ---
 
+## Pickup Items
+- Limited ammunition
+- Scraps for upgrades
+- Lore items, e.g. datapads etc.
+- Water
+- Food
+
+---
+
 ## Progression
 - Unlock new traversal tools
 - Upgrade storm resistance (extend time in field)
