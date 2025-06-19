@@ -12,7 +12,7 @@ This page outlines a realistic, phase-based development workflow for *Dustwalker
 - [X] Add global storm timer with basic UI
 - [ ] Create one test ruin with loot points
 - [X] Detect storm timeout or player return to base
-- [ ] Respawn player to base on storm timeout
+- [X] Respawn player to base on storm timeout
 - [ ] Allow simple upgrades using a `SaveGame` system
 
 **✅ Milestone**: A working run/return loop with collectible resources.
