@@ -23,7 +23,7 @@ This page outlines a realistic, phase-based development workflow for *Dustwalker
 
 **Goal**: Make exploration varied and visually intense.
 
-- [ ] Build simple procedural ruin placement using Blueprints
+- [X] Build simple procedural ruin placement using Blueprints
 - [ ] Integrate storm VFX (Niagara fog, dust, sound)
 - [ ] Time-based storm intensification (visibility, audio)
 - [ ] Optimize with World Partition & Nanite
